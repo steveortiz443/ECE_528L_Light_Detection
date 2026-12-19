@@ -132,11 +132,11 @@ A measured value would likely be slightly lower, as the pull-up resistors need t
 
 ## 7. Known Issues or Limitations
 
-The main issue encountered was a build error for an unresolved symbol. This had been caused by a misspelled function name, "Mutiple" instead of "Multiple", when calling EUSCI_B1_I2C_Send_Multiple_Bytes. The lesson learned from this had been to read the full list of errors, as the one at the bottom named the exact function at fault.
+The main issue encountered was a build error for an unresolved symbol. This had been caused by a misspelled function name, "Mutiple" instead of "Multiple", when calling EUSCI_B1_I2C_Send_Multiple_Bytes. I've learned to carefully check my spelling.
 
 The oscilloscope readings were not obtainable due to time and illness issues.
 
-Another limitation is that the motor speed changes in four set steps, rather than in one smooth ramp. The lux levels may also need to be adjusted depending on the flashlight and the lighting of the room.
+Another limitation is that I did not demonstrate the full speed of the rover in my demonstration video, as I think I set the values too high.
 
 ## 8. References
 
